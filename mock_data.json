@@ -1,0 +1,31 @@
+{
+  "health": { "status": "ok" },
+
+  "sensor": {
+    "temperature": 22.84,
+    "humidity": 57.21,
+    "timestamp": "2026-03-29T12:00:00+01:00"
+  },
+
+  "history": [
+      { "temperature": 20.80, "humidity": 53.20, "timestamp": "2026-03-29T09:00:00+01:00" },
+      { "temperature": 21.00, "humidity": 53.50, "timestamp": "2026-03-29T09:10:00+01:00" },
+      { "temperature": 21.20, "humidity": 54.00, "timestamp": "2026-03-29T09:20:00+01:00" },
+      { "temperature": 21.40, "humidity": 54.30, "timestamp": "2026-03-29T09:30:00+01:00" },
+      { "temperature": 21.60, "humidity": 54.80, "timestamp": "2026-03-29T09:40:00+01:00" },
+      { "temperature": 21.70, "humidity": 55.00, "timestamp": "2026-03-29T09:50:00+01:00" },
+      { "temperature": 21.80, "humidity": 55.05, "timestamp": "2026-03-29T10:00:00+01:00" },
+      { "temperature": 21.85, "humidity": 55.08, "timestamp": "2026-03-29T10:10:00+01:00" },
+      { "temperature": 21.88, "humidity": 55.09, "timestamp": "2026-03-29T10:20:00+01:00" },
+      { "temperature": 21.89, "humidity": 55.10, "timestamp": "2026-03-29T10:30:00+01:00" },
+      { "temperature": 21.90, "humidity": 55.10, "timestamp": "2026-03-29T10:40:00+01:00" },
+      { "temperature": 21.90, "humidity": 55.10, "timestamp": "2026-03-29T10:50:00+01:00" },
+      { "temperature": 21.90, "humidity": 55.10, "timestamp": "2026-03-29T11:00:00+01:00" },
+      { "temperature": 22.10, "humidity": 55.80, "timestamp": "2026-03-29T11:10:00+01:00" },
+      { "temperature": 22.30, "humidity": 56.20, "timestamp": "2026-03-29T11:20:00+01:00" },
+      { "temperature": 22.50, "humidity": 56.90, "timestamp": "2026-03-29T11:30:00+01:00" },
+      { "temperature": 22.70, "humidity": 57.00, "timestamp": "2026-03-29T11:40:00+01:00" },
+      { "temperature": 22.80, "humidity": 57.10, "timestamp": "2026-03-29T11:50:00+01:00" },
+      { "temperature": 22.84, "humidity": 57.21, "timestamp": "2026-03-29T12:00:00+01:00" }
+  ]
+}
